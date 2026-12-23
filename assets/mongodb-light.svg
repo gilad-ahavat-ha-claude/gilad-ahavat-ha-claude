@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img"><title>Tiles drop into a stack, then one lifts out.</title><style>path{stroke-width:.8;stroke-linejoin:round}
+.c0{fill:#c3cad9;stroke:#d3d9e5}
+.c1{fill:#d5dae6;stroke:#d3d9e5}
+.c2{fill:#f1f3f8;stroke:#d3d9e5}
+.c3{fill:none;stroke:#d3d9e5}
+.c4{fill:#267a78;stroke:#27837e}
+.c5{fill:#2a9d8f;stroke:#27837e}
+.c6{fill:#6abab1;stroke:#27837e}
+.c7{fill:#2e7993;stroke:#2f829c}
+.c8{fill:#349cb4;stroke:#2f829c}
+.c9{fill:#71baca;stroke:#2f829c}
+.c10{fill:#ba823c;stroke:#c98c3c}
+.c11{fill:#f4a83d;stroke:#c98c3c}
+.c12{fill:#f7c277;stroke:#c98c3c}
+.c13{fill:#c5ccdb;stroke:#b7c0d2}
+.c14{fill:#e9edf5;stroke:#b7c0d2}
+.c15{fill:#ffffff;stroke:#b7c0d2}
+.c16{fill:#3478ae;stroke:#3681b9}
+.c17{fill:#3d9bd9;stroke:#3681b9}
+.c18{fill:#77b9e4;stroke:#3681b9}
+.c19{fill:#4952ad;stroke:#4e58b8}
+.c20{fill:#5a67d8;stroke:#4e58b8}
+.c21{fill:#8c95e4;stroke:#4e58b8}
+@keyframes m0{0%{transform:translate(0px,-93.5px);opacity:0}2.67%{transform:translate(0px,-93.5px);opacity:0}10.67%{transform:translate(0px,0px);opacity:1}32%{transform:translate(0px,0px);opacity:1}38.67%{transform:translate(0px,0px);opacity:1}48%{transform:translate(0px,0px);opacity:1}72%{transform:translate(0px,0px);opacity:1}80%{transform:translate(0px,0px);opacity:1}85.33%{transform:translate(0px,0px);opacity:1}93.33%{transform:translate(0px,-93.5px);opacity:0}100%{transform:translate(0px,-93.5px);opacity:0}}
+.m0{animation:m0 7.5s cubic-bezier(.35,0,.2,1) infinite}
+@keyframes m1{0%{transform:translate(0px,-93.5px);opacity:0}6.67%{transform:translate(0px,-93.5px);opacity:0}14.67%{transform:translate(0px,0px);opacity:1}32%{transform:translate(0px,0px);opacity:1}38.67%{transform:translate(0px,0px);opacity:1}48%{transform:translate(0px,0px);opacity:1}72%{transform:translate(0px,0px);opacity:1}80%{transform:translate(0px,0px);opacity:1}85.33%{transform:translate(0px,0px);opacity:1}93.33%{transform:translate(0px,-93.5px);opacity:0}100%{transform:translate(0px,-93.5px);opacity:0}}
+.m1{animation:m1 7.5s cubic-bezier(.35,0,.2,1) infinite}
+@keyframes m2{0%{transform:translate(0px,-93.5px);opacity:0}10.67%{transform:translate(0px,-93.5px);opacity:0}18.67%{transform:translate(0px,0px);opacity:1}32%{transform:translate(0px,0px);opacity:1}38.67%{transform:translate(0px,-11.7px);opacity:1}48%{transform:translate(99.3px,37.9px);opacity:1}72%{transform:translate(99.3px,37.9px);opacity:1}80%{transform:translate(0px,-11.7px);opacity:1}85.33%{transform:translate(0px,0px);opacity:1}93.33%{transform:translate(0px,-93.5px);opacity:0}100%{transform:translate(0px,-93.5px);opacity:0}}
+.m2{animation:m2 7.5s cubic-bezier(.35,0,.2,1) infinite}
+@keyframes m3{0%{transform:translate(0px,-93.5px);opacity:0}14.67%{transform:translate(0px,-93.5px);opacity:0}22.67%{transform:translate(0px,0px);opacity:1}32%{transform:translate(0px,0px);opacity:1}38.67%{transform:translate(0px,-32.7px);opacity:1}48%{transform:translate(0px,-32.7px);opacity:1}72%{transform:translate(0px,-32.7px);opacity:1}80%{transform:translate(0px,-32.7px);opacity:1}85.33%{transform:translate(0px,0px);opacity:1}93.33%{transform:translate(0px,-93.5px);opacity:0}100%{transform:translate(0px,-93.5px);opacity:0}}
+.m3{animation:m3 7.5s cubic-bezier(.35,0,.2,1) infinite}
+@keyframes m4{0%{transform:translate(0px,-93.5px);opacity:0}18.67%{transform:translate(0px,-93.5px);opacity:0}26.67%{transform:translate(0px,0px);opacity:1}32%{transform:translate(0px,0px);opacity:1}38.67%{transform:translate(0px,-32.7px);opacity:1}48%{transform:translate(0px,-32.7px);opacity:1}72%{transform:translate(0px,-32.7px);opacity:1}80%{transform:translate(0px,-32.7px);opacity:1}85.33%{transform:translate(0px,0px);opacity:1}93.33%{transform:translate(0px,-93.5px);opacity:0}100%{transform:translate(0px,-93.5px);opacity:0}}
+.m4{animation:m4 7.5s cubic-bezier(.35,0,.2,1) infinite}
+@media (prefers-reduced-motion:reduce){g{animation:none!important}}</style><defs></defs><path class="c0" d="M127.8 195.4L337.8 300.4L337.8 291L127.8 186Z"/><path class="c1" d="M337.8 300.4L471.5 233.5L471.5 224.2L337.8 291Z"/><path class="c2" d="M127.8 186L261.5 119.2L471.5 224.2L337.8 291Z"/><path class="c3" d="M146.9 176.5L356.9 281.5L356.9 290.8M166 166.9L376 271.9L376 281.3M185.1 157.4L395.1 262.4L395.1 271.7M204.2 147.8L414.2 252.8L414.2 262.2M223.3 138.3L433.3 243.3L433.3 252.6M242.4 128.7L452.4 233.7L452.4 243.1M280.6 128.7L146.9 195.5L146.9 204.9M299.6 138.3L166 205.1L166 214.4M318.7 147.8L185.1 214.6L185.1 224M337.8 157.4L204.2 224.2L204.2 233.5M356.9 166.9L223.3 233.7L223.3 243.1M376 176.5L242.4 243.3L242.4 252.6M395.1 186L261.5 252.8L261.5 262.2M414.2 195.5L280.6 262.4L280.6 271.7M433.3 205.1L299.6 271.9L299.6 281.3M452.4 214.6L318.7 281.5L318.7 290.8"/>
+<g class="m0"><path class="c4" d="M166 186L242.4 224.2L242.4 207.8L166 169.6Z"/><path class="c5" d="M242.4 224.2L337.8 176.5L337.8 160.1L242.4 207.8Z"/><path class="c6" d="M166 169.6L261.5 121.9L337.8 160.1L242.4 207.8Z"/></g>
+<g class="m1"><path class="c7" d="M166 169.6L242.4 207.8L242.4 191.4L166 153.3Z"/><path class="c8" d="M242.4 207.8L337.8 160.1L337.8 143.7L242.4 191.4Z"/><path class="c9" d="M166 153.3L261.5 105.5L337.8 143.7L242.4 191.4Z"/></g>
+<g class="m2" style="transform:translate(99.3px,37.9px)"><path class="c10" d="M166 153.3L242.4 191.4L242.4 175.1L166 136.9Z"/><path class="c11" d="M242.4 191.4L337.8 143.7L337.8 127.4L242.4 175.1Z"/><path class="c12" d="M166 136.9L261.5 89.2L337.8 127.4L242.4 175.1Z"/><path class="c13" d="M188 136.4L201.3 143.1L201.3 140.8L188 134.1Z"/><path class="c14" d="M201.3 143.1L273.9 106.8L273.9 104.5L201.3 140.8Z"/><path class="c15" d="M188 134.1L260.5 97.8L273.9 104.5L201.3 140.8Z"/><path class="c13" d="M208 146.4L221.4 153.1L221.4 150.8L208 144.1Z"/><path class="c14" d="M221.4 153.1L271 128.3L271 126L221.4 150.8Z"/><path class="c15" d="M208 144.1L257.6 119.3L271 126L221.4 150.8Z"/><path class="c13" d="M228 156.5L241.4 163.1L241.4 160.8L228 154.1Z"/><path class="c14" d="M241.4 163.1L302.5 132.6L302.5 130.3L241.4 160.8Z"/><path class="c15" d="M228 154.1L289.1 123.6L302.5 130.3L241.4 160.8Z"/></g>
+<g class="m3" style="transform:translate(0px,-32.7px)"><path class="c16" d="M166 136.9L242.4 175.1L242.4 158.7L166 120.5Z"/><path class="c17" d="M242.4 175.1L337.8 127.4L337.8 111L242.4 158.7Z"/><path class="c18" d="M166 120.5L261.5 72.8L337.8 111L242.4 158.7Z"/></g>
+<g class="m4" style="transform:translate(0px,-32.7px)"><path class="c19" d="M166 120.5L242.4 158.7L242.4 142.3L166 104.2Z"/><path class="c20" d="M242.4 158.7L337.8 111L337.8 94.6L242.4 142.3Z"/><path class="c21" d="M166 104.2L261.5 56.4L337.8 94.6L242.4 142.3Z"/></g></svg>
